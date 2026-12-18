@@ -1,5 +1,7 @@
 # Selective Financial Text Distillation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390376.svg)](https://doi.org/10.5281/zenodo.25390376)
+
 **When a classifier asks for review, does it detect difficult sentences or difficult markets?**
 
 On held-out financial news, the reviewed group contains **1.97×** the share of non-unanimous labels seen among direct answers. On 177 FOMC statements, referrals **decrease** in selected historical stress windows. The conditional link does not carry over to real-time financial stress indices or reliable out-of-sample risk forecasts.
