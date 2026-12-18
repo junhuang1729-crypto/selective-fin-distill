@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Review thresholds and financial stress</title>
+<style>
+:root{--ink:#132e43;--muted:#536b78;--teal:#00746f;--blue:#385f9a;--rust:#ab4c12;--bg:#f4f6f5;--card:#fff;--line:#d6e1e3;--pale:#e6f3f0;--zero:#617785;--band:#d6e9e7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:26px 32px 40px}
+a{color:var(--teal);text-underline-offset:3px}
+nav,header,.spread{display:flex;align-items:center;justify-content:space-between;gap:14px}
+nav{margin-bottom:15px}
+.kicker{letter-spacing:.13em;text-transform:uppercase;color:var(--teal);font-size:12px;font-weight:750}
+nav span+span{margin-left:8px;color:var(--muted)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.68rem,3.5vw,2.55rem);line-height:1.16;letter-spacing:-.03em;font-weight:700}
+h2{font-size:18px;line-height:1.3;font-weight:680}
+p{max-width:90ch;color:var(--muted)}
+header{margin:12px 0 24px}
+header p{margin-top:10px;font-size:16px}
+button,select{font:inherit;font-size:14px;font-weight:600;padding:7px 12px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--card);cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+section,article{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:22px 25px;min-width:0}
+small,.note{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:15px;margin:15px 0}
+.control{display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center}
+.control label{font-weight:650}
+input{margin:0;min-width:0;width:100%;accent-color:var(--teal);height:28px;cursor:pointer}
+output{color:var(--teal);font-weight:700;font-size:25px;letter-spacing:-.04em}
+#reset{font-weight:500}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:14px 0 3px;padding-top:17px;border-top:1px solid var(--line)}
+.metric{display:grid;align-content:start;gap:3px}
+.metric span,.metric small{color:var(--muted);font-size:13px}
+.metric b{font-size:clamp(25px,3.1vw,33px);line-height:1.14;font-weight:650;letter-spacing:-.035em}
+.metric:first-child b,.highlight{color:var(--teal)}
+.metric:last-child b{color:var(--rust)}
+.info{margin:9px 0 5px;color:var(--muted);font-size:13px}
+.bar{margin-top:15px}
+.track{margin-top:5px;border-radius:3px;background:var(--bg);height:10px;overflow:hidden}
+.fill{height:100%;background:var(--blue);border-radius:3px}
+.bar:first-child .fill{background:var(--teal)}
+.bar .spread{font-size:14px}
+strong{font-weight:650}
+#plot{width:100%;display:block}
+#plot text{font:12px system-ui;fill:var(--muted)}
+#plot .line{stroke:var(--line);stroke-width:1}
+#plot .zero{stroke:var(--zero);stroke-width:1.4}
+#plot .estimate{stroke:var(--teal);stroke-width:2.4;fill:none}
+#plot .interval{fill:var(--band)}
+#plot .cursor{stroke:var(--rust);stroke-width:1.4;stroke-dasharray:4 3}
+#plot .chosen{fill:var(--rust);stroke:var(--card);stroke-width:1.6}
+.trace{font-size:13px;background:var(--pale);border-radius:8px;padding:9px 11px;margin-top:7px}
+.trace strong{color:var(--teal)}
+#summary{margin:13px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:9px}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 4px}
+th{font-weight:500;font-size:13px;color:var(--muted)}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+.sig{font-weight:700;color:var(--teal)}
+#target{min-width:170px}
+footer{padding:20px 3px 0;display:flex;gap:12px;flex-wrap:wrap;font-size:13px}
+.note{margin-top:14px}
+@media(max-width:800px){
+main{padding:20px}.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.control{grid-template-columns:1fr auto auto}
+.control input{grid-row:2;grid-column:1/-1}.metric b{font-size:26px}article,section{padding:17px}
+.spread.wrap{align-items:flex-start;flex-direction:column;gap:8px}
+}
+@media(max-width:510px){main{padding:14px 10px}section,article{padding:14px}button{padding:6px 8px}.control{gap:8px}.metric span,.metric small,.info,.note{font-size:12px}
+h2{font-size:16px}header p{font-size:14px}.kicker{font-size:10px}nav span+span{display:none}
+#plot{min-height:150px}#plot text{font-size:17px}.metrics{gap:16px 10px}table{font-size:12px}th,td{padding:9px 2px}th{font-size:11px}td:first-child{max-width:86px}.metric b,output{font-size:23px}}
+@media(prefers-color-scheme:dark){
+:root{--ink:#e2eef5;--muted:#acc1ca;--teal:#64d6c5;--blue:#90afe1;--rust:#ffb47e;--card:#142837;--bg:#0b1a25;--line:#345060;--pale:#173d42;--zero:#b7c8cf;--band:#2c5059}}
+@media print{body{background:white}nav button,#reset{display:none}main{padding:0}section,article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<nav><div class="kicker"><span>Financial text lab</span><span> / 01 &nbsp; 2006–2026</span></div><button type="button" id="locale">中文</button></nav>
+<header><div><h1 id="title"></h1><p id="deck"></p></div></header>
+<section aria-labelledby="label">
+<div class="control">
+<label id="label" for="policy"></label><input id="policy" type="range" min="50" max="95" step="1" value="80">
+<output for="policy" id="choice">80%</output><button type="button" id="reset"></button>
+</div>
+<p class="info" id="help"></p>
+<div id="metrics" class="metrics" aria-live="polite"></div>
+</section>
+<div class="grid">
+<article>
+<h2 id="t1"></h2><p class="info" id="s1"></p>
+<svg id="plot" role="img" viewBox="0 0 490 226"></svg>
+<div class="trace" id="result"></div>
+</article>
+<article>
+<h2 id="t2"></h2><p class="info" id="s2"></p>
+<div id="bars"></div><div class="trace" id="summary"></div>
+</article>
+</div>
+<section>
+<div class="spread wrap"><h2 id="t3"></h2><select id="target" aria-label="Outcome / 目标"></select></div>
+<p class="info" id="s3"></p>
+<table><thead id="head"></thead><tbody id="rows"></tbody></table>
+<p class="note" id="foot"></p>
+</section>
+<footer>
+<a href="../README.md" id="home"></a>
+<a href="abstention-crisis-mechanism-study.md" id="study"></a>
+<a href="../results/tables/coverage_sweep.csv">CSV · 46</a>
+<a href="../results/tables/increment.csv">CSV · 24 + 18</a>
+</footer>
+<noscript>This viewer requires local JavaScript. Results are available in the linked CSV files.</noscript>
+</main>
+<script type="application/json" id="numerical">__NUMERICAL_TABLES__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("numerical").textContent);
+let zh=navigator.language.toLowerCase().startsWith("zh");
+const L=(en,cn)=>zh?cn:en;
+const pct=n=>(n*100).toFixed(2)+"%";
+const val=n=>(+n).toFixed(3).replace("-","−");
+const ci=(a,b)=>"["+val(a)+", "+val(b)+"]";
+const adj=n=>(+n).toFixed(4);
+function localize(){
+  document.documentElement.lang=zh?"zh-CN":"en";
+  const text={
+    locale:L("中文","English"),
+    title:L("Review thresholds and financial stress","拒答阈值与金融压力"),
+    deck:L("Referral identifies difficult news. On policy statements it falls inside dated crisis windows, with no reliable gain in forecasting risk.","复核组富集了标注有分歧的新闻。危机窗口内政策声明的复核率却下降，样本外风险预测也没有稳定改善。"),
+    label:L("Target direct coverage","目标直出覆盖率"),
+    reset:L("Reset to 80%","重置到 80%"),
+    help:L("46 measured policies. Each threshold comes from separate calibration data. Results use the distilled single encoder.","46 个实际检验过的策略。阈值都由独立校准集确定，直出模型为单个蒸馏编码器。"),
+    t1:L("01   Conditional crisis association","01　调整后的危机关联"),
+    s1:L("177 releases. Partial correlation of referral with dated stress windows. Shading is a simultaneous 95% band across 46 targets.","177 次发布。曲线为拒答率与危机窗口的偏相关，阴影为覆盖 46 个目标的 95% 同时置信带。"),
+    t2:L("02   Share sent to review","02　各体裁转复核比例"),
+    s2:L("One frozen policy on transfer. Review includes both arbitration and human referral. Policy texts have no sentiment labels.","迁移后冻结策略。复核包括模型仲裁和人工两档，政策文本没有情绪真值。"),
+    t3:L("03   Primary tests at the fixed 80% target","03　固定 80% 目标的主检验"),
+    s3:L("This table is independent of the slider. Pick an outcome to compare signals. Holm correction covers all 24 primary tests.","下表固定原始策略，不随滑块变化。切换目标可比较四个信号，校正范围为全部 24 项主检验。"),
+    foot:L("Controls include length, neural and dictionary sentiment moments, rolling input cross-entropy, TF-IDF distance, pre-release VIX, realized volatility and time. Intervals use 4,999 paired draws of eight consecutive releases. Dates refer to the public history available by December 17, 2026.","控制篇幅、模型与词典情绪均值和方差、滚动输入交叉熵、TF-IDF 距离、事前 VIX、已实现波动率和时间趋势。区间使用 4,999 次配对移动块重抽，每块 8 份声明。市场数据截至 2026 年 12 月 17 日。"),
+    home:L("Readme","仓库说明"),study:L("Mechanism study · 中文","机制研究报告")
+  };
+  for(const [k,v] of Object.entries(text)) el(k).textContent=v;
+  document.title=text.title;
+  const keys=["crisis","STLFSI","NFCI","log_fwd20","STLFSI_future","NFCI_future"];
+  const labels=L(["Dated stress windows","STLFSI now","NFCI now","Forward log RV, 20d","STLFSI in four weeks","NFCI in four weeks"],
+                 ["指定危机窗口","已发布 STLFSI","已发布 NFCI","未来 20 日对数波动","四周后 STLFSI","四周后 NFCI"]);
+  const previous=el("target").value||"crisis";
+  el("target").replaceChildren(...keys.map((k,i)=>new Option(labels[i],k)));
+  el("target").value=previous;
+  draw();primary();
+}
+
+function plot(row){
+  const X=n=>48+9.4*(n-50), Y=n=>14+176*(.3-n)/.9;
+  const xy=(d,k)=>X(d.target)+","+Y(d[k]);
+  const points=(arr,k)=>arr.map(d=>xy(d,k)).join(" ");
+  const band=points(data.grid,"simultaneous_hi")+" "+points(data.grid.slice().reverse(),"simultaneous_lo");
+  let s=`<polygon class="interval" points="${band}"/>`;
+  for(const y of [-.6,-.4,-.2,0,.2]){
+    s+=`<line x1="48" y1="${Y(y)}" x2="471" y2="${Y(y)}" class="${y?"line":"zero"}"/>
+      <text x="41" y="${Y(y)+4}" text-anchor="end">${y.toFixed(1).replace("-","−")}</text>`;
+  }
+  for(const x of [50,60,70,80,90,95]){
+    s+=`<text x="${X(x)}" y="211" text-anchor="middle">${x}%</text>`;
+  }
+  s+=`<polyline class="estimate" points="${points(data.grid,"estimate")}"/>
+      <line x1="${X(row.target)}" y1="16" x2="${X(row.target)}" y2="190" class="cursor"/>
+      <circle class="chosen" cx="${X(row.target)}" cy="${Y(row.estimate)}" r="5.7"/>`;
+  el("plot").innerHTML=s;
+  el("plot").setAttribute("aria-label",L("Partial correlation at ","偏相关，直出目标 ")+row.target+"%, "+val(row.estimate));
+}
+function draw(){
+  const t=Number(el("policy").value);
+  const r=data.grid[t-50];
+  el("choice").textContent=t+"%";
+  let metrics=[
+    [L("Direct news accuracy","新闻直出准确率"),pct(r.news_accuracy),L("Measured on ","实测直出 ")+r.news_n+L(" items"," 条")],
+    [L("Realized news coverage","新闻实际覆盖率"),pct(r.news_coverage),L("Out of 4,836 items","共 4,836 条新闻")],
+    [L("Non-unanimity ratio","非全票比例之比"),r.ratio.toFixed(2)+"×",L("Reviewed ÷ direct","复核组 ÷ 直出组")],
+    [L("Crisis association","拒答率与危机窗口"),val(r.estimate),L("46-test Holm p = ","46 项校正 p = ")+adj(r.p_holm)]
+  ];
+  el("metrics").innerHTML=metrics.map(d=>`<div class="metric"><span>${d[0]}</span><b>${d[1]}</b><small>${d[2]}</small></div>`).join("");
+  plot(r);
+  el("result").innerHTML=`<strong>${L("Simultaneous interval","同时区间")} ${ci(r.simultaneous_lo,r.simultaneous_hi)}</strong> · ${L("Pointwise","逐项")} ${ci(r.lo,r.hi)}`;
+  const genres=[
+    [L("News","金融新闻"),"4,836",1-r.news_coverage],
+    [L("Financial posts","金融推文"),"2,388",r.posts_referral],
+    [L("Policy sentences","政策句子"),"2,547",r.sentences_referral],
+    [L("Policy paragraphs","政策段落"),"753",r.paragraphs_referral]
+  ];
+  el("bars").innerHTML=genres.map(d=>`<div class="bar"><div class="spread"><span>${d[0]} <small>· ${d[1]}</small></span><strong>${pct(d[2])}</strong></div><div class="track"><div class="fill" style="width:${pct(d[2])}"></div></div></div>`).join("");
+  el("summary").innerHTML=L("Share of non-unanimous news cases in each group","各组非全票新闻占比")+`<br><strong>${L("Direct","直出")} ${pct(r.nonunanimous_direct)} &nbsp; · &nbsp; ${L("Reviewed","复核")} ${pct(r.nonunanimous_review)}</strong>`;
+}
+function primary(){
+  const signals=L({rejection:"Referral rate",total:"Predictive entropy",within:"Mean entropy",mi:"Seed MI"},
+                  {rejection:"拒答率",total:"单句总熵",within:"平均预测熵",mi:"种子互信息"});
+  const t=el("target").value;
+  let subset=data.main.filter(d=>d.target===t);
+  const fields=[L("Signal","信号")+" · n="+subset[0].n,"r",L("95% interval","95% 区间"),"Holm p"];
+  el("head").innerHTML="<tr>"+fields.map(x=>`<th scope="col">${x}</th>`).join("")+"</tr>";
+  el("rows").innerHTML=subset.map(d=>`<tr><td>${signals[d.signal]}</td><td>${val(d.estimate)}</td><td>${ci(d.lo,d.hi)}</td><td class="${+d.p_holm<.05?"sig":""}">${adj(d.p_holm)}</td></tr>`).join("");
+}
+el("policy").addEventListener("input",draw);
+el("reset").addEventListener("click",()=>{el("policy").value="80";draw()});
+el("locale").addEventListener("click",()=>{zh=!zh;localize()});
+el("target").addEventListener("change",primary);
+localize();
+</script>
+</body>
+</html>

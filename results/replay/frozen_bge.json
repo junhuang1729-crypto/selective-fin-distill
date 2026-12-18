@@ -1,0 +1,21 @@
+{
+  "n_rows": 11164,
+  "seconds": 4.210491600097157,
+  "parameters": 33212160,
+  "anchor_seconds": 1.4949204000877216,
+  "masked_rows": 3744,
+  "masked_fpb_fraction": 0.23428453267162944,
+  "max_tangent_dot": 5.707240235963695e-16,
+  "bge": {
+    "probe_seconds": 0.6183992000296712,
+    "sha256": "79f15e777c5db8558c32d617a08bbca9ef9e4b82d287fb9394633b99a1acb8aa"
+  },
+  "residual": {
+    "probe_seconds": 0.83328760007862,
+    "sha256": "dd4e141fbfad79930613de0f7de0060c613b6daadd9dff373d90e9fff37db52d"
+  },
+  "combined": {
+    "probe_seconds": 2.1110119000077248,
+    "sha256": "a98c97678198d350c1a94836bf360e89b98ad981a29565284fe49308cf15f567"
+  }
+}

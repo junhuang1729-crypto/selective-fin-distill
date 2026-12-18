@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Selective Financial Text Distillation"
+message: "If you use this benchmark, code, or the 320 minimal financial direction pairs, please cite this repository."
+type: software
+authors:
+  - family-names: Huang
+    given-names: Jun
+    affiliation: ShanghaiTech University
+    email: junhuang1729@gmail.com
+repository-code: "https://github.com/junhuang1729-crypto/selective-fin-distill"
+abstract: >-
+  Reproducible benchmark and empirical study on selective-cascade financial text
+  distillation, calibration, 320 minimal financial direction pairs, human
+  annotation disagreement capture, and point-in-time evaluation of whether
+  classifier abstention on FOMC policy statements detects market crises after
+  controlling for sentiment, length, textual novelty, and contemporaneous
+  volatility.
+keywords:
+  - financial-nlp
+  - knowledge-distillation
+  - selective-classification
+  - calibration
+  - minimal-pairs
+  - fomc
+  - financial-stress
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"

@@ -1,0 +1,26 @@
+{
+  "name": "kd_f0_s71",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a_ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d",
+  "n_train": 3388,
+  "n_eval": 7776,
+  "fold": 0,
+  "seed": 71,
+  "soft_weight": 0.25,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 33.06932159990538,
+  "eval_seconds": 2.29468219995033,
+  "peak_fit_bytes": 3459110400,
+  "training_loss": [
+    0.8220563616071429,
+    0.5787801010690304,
+    0.5056071996407356,
+    0.4733783672382305
+  ],
+  "train_truncated": 1,
+  "original_sha256": "4ca7140085d3e4a42a364e85fe6a9f04c6bb82c82dd95822aa345a473b25a59c",
+  "sha256": "07af5b95fce45fd33c6875cc1ff719fecc2f3bddbc02e244b98bc766f1d3fad5"
+}

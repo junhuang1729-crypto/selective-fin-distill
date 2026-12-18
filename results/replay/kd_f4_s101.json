@@ -1,0 +1,26 @@
+{
+  "name": "kd_f4_s101",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a_ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d",
+  "n_train": 3387,
+  "n_eval": 7777,
+  "fold": 4,
+  "seed": 101,
+  "soft_weight": 0.25,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 32.59987150004599,
+  "eval_seconds": 2.21263279998675,
+  "peak_fit_bytes": 3268571648,
+  "training_loss": [
+    0.8096684156563699,
+    0.5559737974470401,
+    0.4993726011219368,
+    0.46882042379410244
+  ],
+  "train_truncated": 0,
+  "original_sha256": "731df58631ba9572a5b260e423d0dead662a1c13dac108cb49b0ef2add0063fa",
+  "sha256": "dfe31ee916338f5d2ffc9e6a5cebce2481604a73303d10d7527e0f08283b9640"
+}

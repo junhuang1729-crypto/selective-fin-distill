@@ -1,0 +1,28 @@
+{
+  "rows": 7864,
+  "parameters": 1543714304,
+  "seconds_per_template": [
+    305.24104069999885,
+    306.6424385000719
+  ],
+  "peak_bytes": [
+    3528930304,
+    3528930304
+  ],
+  "option_ids": [
+    32,
+    33,
+    34
+  ],
+  "wrapped_validity": [
+    0.9998728382502543,
+    1.0
+  ],
+  "syntax_validity": [
+    0.0,
+    0.2992115971515768
+  ],
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a",
+  "original_sha256": "ee44a15fb77c188d70c9af4482480dea830605bd3efe44c5da99a987ab7ba8d6",
+  "sha256": "ee44a15fb77c188d70c9af4482480dea830605bd3efe44c5da99a987ab7ba8d6"
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "file": "downloads/SPX_History.csv",
+    "dataset": "cboe",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv",
+    "revision": "2026-12-17",
+    "license": "Cboe public history, proprietary, local research only",
+    "size": 294252,
+    "sha256": "962101880296f2ea70089f64d95509deaa9f18739361f5485ea8aec6096e3b4f"
+  },
+  {
+    "file": "downloads/VIX_History.csv",
+    "dataset": "cboe",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "revision": "2026-12-17",
+    "license": "Cboe public history, proprietary, local research only",
+    "size": 476083,
+    "sha256": "b26d29df34e815becf4af0c5f76b59673a90dbffe0f8c8f0afb148dd0cbfc482"
+  },
+  {
+    "file": "downloads/fpb/FinancialPhraseBank-v1.0.zip",
+    "dataset": "fpb",
+    "url": "https://huggingface.co/datasets/takala/financial_phrasebank/resolve/8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964/data/FinancialPhraseBank-v1.0.zip",
+    "revision": "8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964",
+    "license": "CC-BY-NC-SA-3.0",
+    "size": 681890,
+    "sha256": "0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6"
+  },
+  {
+    "file": "downloads/fpb/README.md",
+    "dataset": "fpb",
+    "url": "https://huggingface.co/datasets/takala/financial_phrasebank/resolve/8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964/README.md",
+    "revision": "8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964",
+    "license": "CC-BY-NC-SA-3.0",
+    "size": 9582,
+    "sha256": "274523f90fee5ef947c24bd95388818a551dbd2c1d9ee55469446329cb6c82e0"
+  },
+  {
+    "file": "downloads/twitter/sent_valid.csv",
+    "dataset": "twitter",
+    "url": "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment/resolve/ccbe24de388e287beb92dd393a335c376b350ac3/sent_valid.csv",
+    "revision": "ccbe24de388e287beb92dd393a335c376b350ac3",
+    "license": "MIT (card), underlying content rights reserved",
+    "size": 217378,
+    "sha256": "31ea8274c98b52212daa68f2fb962811bf1913c1efe51b99765c8e2311806de6"
+  },
+  {
+    "file": "downloads/twitter/sent_train.csv",
+    "dataset": "twitter",
+    "url": "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment/resolve/ccbe24de388e287beb92dd393a335c376b350ac3/sent_train.csv",
+    "revision": "ccbe24de388e287beb92dd393a335c376b350ac3",
+    "license": "MIT (card), underlying content rights reserved",
+    "size": 858645,
+    "sha256": "71aa99d0d37feced03c999ec23b5b25302c92f39d69b6acb0a37aa076c5420e8"
+  },
+  {
+    "file": "downloads/twitter/README.md",
+    "dataset": "twitter",
+    "url": "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment/resolve/ccbe24de388e287beb92dd393a335c376b350ac3/README.md",
+    "revision": "ccbe24de388e287beb92dd393a335c376b350ac3",
+    "license": "MIT (card), underlying content rights reserved",
+    "size": 1390,
+    "sha256": "8dd3a8a9c680c8bb6fdd6f3f329b2fb619a64260cd429db05ff304b68b7f533b"
+  },
+  {
+    "file": "downloads/twitter/sent_dataset_meta.txt",
+    "dataset": "twitter",
+    "url": "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment/resolve/ccbe24de388e287beb92dd393a335c376b350ac3/sent_dataset_meta.txt",
+    "revision": "ccbe24de388e287beb92dd393a335c376b350ac3",
+    "license": "MIT (card), underlying content rights reserved",
+    "size": 48,
+    "sha256": "692912b7642fe23ace6e26cd4461e21614793eddf2f39ee1df6bff06141bc799"
+  },
+  {
+    "file": "models/roberta/config.json",
+    "dataset": "roberta",
+    "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/config.json",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "license": "MIT",
+    "size": 481,
+    "sha256": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9"
+  },
+  {
+    "file": "models/roberta/tokenizer.json",
+    "dataset": "roberta",
+    "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer.json",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "license": "MIT",
+    "size": 1355863,
+    "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+  },
+  {
+    "file": "models/roberta/vocab.json",
+    "dataset": "roberta",
+    "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/vocab.json",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "license": "MIT",
+    "size": 898823,
+    "sha256": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+  },
+  {
+    "file": "models/roberta/merges.txt",
+    "dataset": "roberta",
+    "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/merges.txt",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "license": "MIT",
+    "size": 456318,
+    "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+  },
+  {
+    "file": "models/roberta/model.safetensors",
+    "dataset": "roberta",
+    "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/model.safetensors",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "license": "MIT",
+    "size": 498818054,
+    "sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+  },
+  {
+    "file": "models/roberta/README.md",
+    "dataset": "roberta",
+    "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/README.md",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "license": "MIT",
+    "size": 9079,
+    "sha256": "139c5c5c8d734a8841928308cf7f083018aa5cc49f903c5199e3f1563b3ded51"
+  },
+  {
+    "file": "models/bge/config.json",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 743,
+    "sha256": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750"
+  },
+  {
+    "file": "models/bge/tokenizer_config.json",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer_config.json",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 366,
+    "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+  },
+  {
+    "file": "models/bge/tokenizer.json",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer.json",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 711396,
+    "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  },
+  {
+    "file": "models/bge/special_tokens_map.json",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/special_tokens_map.json",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 125,
+    "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+  },
+  {
+    "file": "models/bge/vocab.txt",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/vocab.txt",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 231508,
+    "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  {
+    "file": "models/bge/model.safetensors",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/model.safetensors",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 133466304,
+    "sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+  },
+  {
+    "file": "models/bge/README.md",
+    "dataset": "bge",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "license": "MIT",
+    "size": 94783,
+    "sha256": "ddb964361a55c6e5dfca6361615854b260c9c960205d04c7520151aaa1d75837"
+  },
+  {
+    "file": "models/qwen/config.json",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 660,
+    "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+  },
+  {
+    "file": "models/qwen/tokenizer.json",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer.json",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 7031645,
+    "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  },
+  {
+    "file": "models/qwen/tokenizer_config.json",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 7305,
+    "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+  },
+  {
+    "file": "models/qwen/generation_config.json",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 242,
+    "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+  },
+  {
+    "file": "models/qwen/vocab.json",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/vocab.json",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "file": "models/qwen/merges.txt",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/merges.txt",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "file": "models/qwen/model.safetensors",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 3087467144,
+    "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+  },
+  {
+    "file": "models/qwen/README.md",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/README.md",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 4917,
+    "sha256": "2e1bcd8bd964728a820be709fa0f7b9dd54817a94fd2254c535df70c5e67fada"
+  },
+  {
+    "file": "models/qwen/LICENSE",
+    "dataset": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/LICENSE",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "size": 11343,
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+  }
+]

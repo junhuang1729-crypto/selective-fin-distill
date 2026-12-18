@@ -1,0 +1,23 @@
+{
+  "rows": 7864,
+  "parameters": 1543714304,
+  "seconds_per_template": [
+    91.0110966002103,
+    88.25393579993397,
+    88.21426050027367
+  ],
+  "peak_bytes": [
+    3403796480,
+    3403796480,
+    3403796480
+  ],
+  "option_ids": [
+    32,
+    33,
+    34
+  ],
+  "syntax_validity": null,
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a",
+  "original_sha256": "ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d",
+  "sha256": "ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d"
+}

@@ -1,0 +1,37 @@
+# Allow local research without redistributing source pages or model weights.
+.cache/
+.venv/
+env/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.coverage
+Thumbs.db
+.DS_Store
+logs/
+dist/
+build/
+*.part
+*.log
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.zip
+*.parquet
+*.pkl
+*.csv.tmp
+.env
+# Model feature dumps are regenerable. Keep only derived public tables.
+results/models/
+results/analysis/
+results/download_receipt.json
+results/fed_receipt.json
+results/market_receipt.json
+results/probabilities.npz
+results/*.tmp
+.vscode/
+.idea/

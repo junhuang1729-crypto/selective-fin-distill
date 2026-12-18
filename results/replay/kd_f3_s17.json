@@ -1,0 +1,26 @@
+{
+  "name": "kd_f3_s17",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a_ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d",
+  "n_train": 3379,
+  "n_eval": 7785,
+  "fold": 3,
+  "seed": 17,
+  "soft_weight": 0.25,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 32.8530344000319,
+  "eval_seconds": 2.200370499980636,
+  "peak_fit_bytes": 3483751936,
+  "training_loss": [
+    0.8253092544253108,
+    0.5595122577523861,
+    0.5012289398906851,
+    0.46853786715744306
+  ],
+  "train_truncated": 1,
+  "original_sha256": "2930afec291c194268dd77f42651fe768fbecfb608e8aabeb0f7155e375522dc",
+  "sha256": "042e0b02ee3bb19d3e0ca905fa54aaf85d5ecc645854251cf35a1ea1e7140fb6"
+}

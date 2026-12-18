@@ -1,0 +1,16 @@
+{
+  "releases": 177,
+  "sentences": 2547,
+  "seeds": [
+    17,
+    43,
+    71,
+    101,
+    137
+  ],
+  "bootstrap_draws": 4999,
+  "n_episodes": 36,
+  "quarters": 84,
+  "max_entropy_difference": 1.6653345369377348e-16,
+  "time_seconds": 100.50824450002983
+}

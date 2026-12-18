@@ -1,0 +1,23 @@
+[project]
+name = "selective-fin-distill"
+version = "1.0.0"
+description = "Reproducible financial text selection and stress-event diagnostics"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 104
+target-version = "py311"

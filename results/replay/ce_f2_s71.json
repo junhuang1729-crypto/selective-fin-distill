@@ -1,0 +1,26 @@
+{
+  "name": "ce_f2_s71",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a",
+  "n_train": 3385,
+  "n_eval": 7779,
+  "fold": 2,
+  "seed": 71,
+  "soft_weight": 0,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 32.571345500065945,
+  "eval_seconds": 2.2328096999553964,
+  "peak_fit_bytes": 3457537536,
+  "training_loss": [
+    0.7091978628138847,
+    0.32483497968980796,
+    0.2195822057907127,
+    0.14181247187153803
+  ],
+  "train_truncated": 1,
+  "original_sha256": "285538a9b57401f2caf65a71a7008e3f02760980c9e7b7dbe7fea75bfee18b4b",
+  "sha256": "d79474954c72e19aa6333fe01ff8cad05a2bb7a429879cc701b96ebc7b33c7bd"
+}

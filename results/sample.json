@@ -1,0 +1,61 @@
+{
+  "raw_sizes": [
+    4846,
+    4217,
+    3453,
+    2264
+  ],
+  "distinct_sentences": 4838,
+  "kept": 4836,
+  "conflicting_texts": 2,
+  "groups": 4682,
+  "largest_group": 8,
+  "tier_counts": [
+    627,
+    761,
+    1189,
+    2259
+  ],
+  "class_counts": [
+    604,
+    2871,
+    1361
+  ],
+  "domains": {
+    "fpb": 4836,
+    "fed": 2547,
+    "twitter": 2388,
+    "paragraph": 753,
+    "pairs": 640
+  },
+  "folds": [
+    {
+      "train": 3388,
+      "test": 971,
+      "cal": 477
+    },
+    {
+      "train": 3388,
+      "test": 962,
+      "cal": 486
+    },
+    {
+      "train": 3385,
+      "test": 967,
+      "cal": 484
+    },
+    {
+      "train": 3379,
+      "test": 968,
+      "cal": 489
+    },
+    {
+      "train": 3387,
+      "test": 968,
+      "cal": 481
+    }
+  ],
+  "row_sha256": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c",
+  "split_sha256": "545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a",
+  "pair_sha256": "2be3bde5f38f242cdf2aa6f66149109c342fb2853a6346629dca59cf9836f65c"
+}

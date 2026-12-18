@@ -1,0 +1,26 @@
+{
+  "name": "ce_f3_s17",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a",
+  "n_train": 3379,
+  "n_eval": 7785,
+  "fold": 3,
+  "seed": 17,
+  "soft_weight": 0,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 32.700167300063185,
+  "eval_seconds": 2.1923208999214694,
+  "peak_fit_bytes": 3483751936,
+  "training_loss": [
+    0.7265851872317993,
+    0.3281546234555342,
+    0.22260693778438517,
+    0.1530163108191218
+  ],
+  "train_truncated": 1,
+  "original_sha256": "57638b3e3288b649b4a2982c31b6ed0b2b164746ac6b91f64b79ee123289768c",
+  "sha256": "32ef26e71aaf6e00f1cd21ab0809f2e2e96c540c5c18eca2d6c5cbeabc0d7c20"
+}

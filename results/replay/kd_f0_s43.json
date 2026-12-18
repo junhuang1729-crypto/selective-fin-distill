@@ -1,0 +1,26 @@
+{
+  "name": "kd_f0_s43",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a_ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d",
+  "n_train": 3388,
+  "n_eval": 7776,
+  "fold": 0,
+  "seed": 43,
+  "soft_weight": 0.25,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 33.13629460008815,
+  "eval_seconds": 2.180641100043431,
+  "peak_fit_bytes": 3477329408,
+  "training_loss": [
+    0.8009920987215909,
+    0.5549298751452738,
+    0.49560946810203294,
+    0.46246417157061687
+  ],
+  "train_truncated": 1,
+  "original_sha256": "aa65dbe152c34448fe46969e38ddc11d8e3ab79cb9b0f93e4ea1d6d59765f382",
+  "sha256": "d8697a441a365f6fa276ac70f5545c03ad34b9dbfdc3161b1d11b8da7ca245e7"
+}

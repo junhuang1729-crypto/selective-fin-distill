@@ -1,0 +1,26 @@
+{
+  "name": "ce_f4_s43",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a",
+  "n_train": 3387,
+  "n_eval": 7777,
+  "fold": 4,
+  "seed": 43,
+  "soft_weight": 0,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 32.81203959998675,
+  "eval_seconds": 2.2166785000590608,
+  "peak_fit_bytes": 3266736640,
+  "training_loss": [
+    0.6968993780216637,
+    0.321663094298974,
+    0.19775023008469886,
+    0.14718598195997565
+  ],
+  "train_truncated": 0,
+  "original_sha256": "157d618760530ca470db795f040f7d5b514ba2521dc38a2b2cfc7702052838dc",
+  "sha256": "b8183870204ad4ca779e9a1e511768909e57731f6f209bb2ece3cb4d749645c3"
+}

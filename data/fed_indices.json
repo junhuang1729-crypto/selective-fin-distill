@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "sha256": "06a24d15d12cdbeafc6194ad9094c8699867e9172988da012d726519486239d5"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2006.htm",
+    "sha256": "c025c7eb94504729b0b79f7b05fdc3cd74ad3830ef3218ae6e4b2bdbd755e94e"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2007.htm",
+    "sha256": "26bedcc467ab2dece9e88b3b40e852df30b174efc7712629e3c0f57ab9d996fb"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm",
+    "sha256": "18522b8c9482bd9a37b81f4f90e6b6c806f625f3723d2fceb9c79dc6900986b6"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm",
+    "sha256": "b9bf58eeb6807939d948a7466b4a1920724373fa23441cb9b09ac3e7b964c209"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm",
+    "sha256": "28065da71ca53f29c40fb3c016835cceb6c04cbb442a70489cc1898562ddd4af"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm",
+    "sha256": "fd88ac759fd280e2ecfb4f71e68d111f207b6df487d6dfb7a7102a995faac186"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm",
+    "sha256": "5eef746c12e20e27181d311d5d26297d3d5fcce8ad28d2e5c29df6c50f844b40"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm",
+    "sha256": "da28f3812abdd0d03c8630a9b6f8c0943be590250d0766436cbc502618324a33"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm",
+    "sha256": "fc7644fc7d830f8396ac16d04742d4e6400bebf60682cfd18a74803f8211563f"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm",
+    "sha256": "a656aaeeb8562ca4084b506f92179abc126b5a9813f431b44bfc3c289f221a19"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm",
+    "sha256": "3ae0fc23b65e58936f40380c512224d9288fa602f94f191f8f8581aa2b969faf"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm",
+    "sha256": "d6fb61de00305d3d2ff1c19fb52a0f7fe16dcbb1421925f81a2f5459dc66c40e"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm",
+    "sha256": "7ed8e206c6532d1daafd4d62dcc2cc9bb9dcfb635c9b8af4f6e8e8d008ea5ead"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm",
+    "sha256": "fd56b7036b69c7e5d9829fc379e57159d38f95fae2890a5f1339ce4b6b147491"
+  },
+  {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+    "sha256": "e1bb87bca0215f554d693075012214c5cff952ea24bc552d46cbcc22a2af1058"
+  }
+]

@@ -1,0 +1,2175 @@
+{
+  "replay": {
+    "mode": "replay",
+    "equal": true,
+    "groups": {
+      "tables": {
+        "files": 54,
+        "reference": "9e734343442f9eed363c7624fe9da7245d2ab98da17e63b2bd65f47303791d7b",
+        "candidate": "9e734343442f9eed363c7624fe9da7245d2ab98da17e63b2bd65f47303791d7b",
+        "differences": []
+      },
+      "figures": {
+        "files": 18,
+        "reference": "2d67c26461e6f780ac4a997357e6aa4c63c89fda36e79550a72ca23c2bbf17bb",
+        "candidate": "2d67c26461e6f780ac4a997357e6aa4c63c89fda36e79550a72ca23c2bbf17bb",
+        "differences": []
+      },
+      "explorer": {
+        "files": 1,
+        "reference": "8518e919a6fc2196a6aebf7fb8e10778dd857daa15cd14b7ebac810b242b7e7e",
+        "candidate": "8518e919a6fc2196a6aebf7fb8e10778dd857daa15cd14b7ebac810b242b7e7e",
+        "differences": []
+      },
+      "market_intermediates": {
+        "files": 5,
+        "reference": "bddb15698cf18f9ebfaf80a8cb63132949f1b62a1303cb41b7f0bfb0b8b07c7c",
+        "candidate": "bddb15698cf18f9ebfaf80a8cb63132949f1b62a1303cb41b7f0bfb0b8b07c7c",
+        "differences": []
+      }
+    }
+  },
+  "full": {
+    "mode": "full",
+    "equal": true,
+    "groups": {
+      "tables": {
+        "files": 54,
+        "reference": "38c81dedf84a20f314d4175e4ac4c4a06f66916a24e877a4b3615041ddb1d573",
+        "candidate": "38c81dedf84a20f314d4175e4ac4c4a06f66916a24e877a4b3615041ddb1d573",
+        "differences": []
+      },
+      "figures": {
+        "files": 18,
+        "reference": "2d67c26461e6f780ac4a997357e6aa4c63c89fda36e79550a72ca23c2bbf17bb",
+        "candidate": "2d67c26461e6f780ac4a997357e6aa4c63c89fda36e79550a72ca23c2bbf17bb",
+        "differences": []
+      },
+      "explorer": {
+        "files": 1,
+        "reference": "8518e919a6fc2196a6aebf7fb8e10778dd857daa15cd14b7ebac810b242b7e7e",
+        "candidate": "8518e919a6fc2196a6aebf7fb8e10778dd857daa15cd14b7ebac810b242b7e7e",
+        "differences": []
+      },
+      "market_intermediates": {
+        "files": 5,
+        "reference": "bddb15698cf18f9ebfaf80a8cb63132949f1b62a1303cb41b7f0bfb0b8b07c7c",
+        "candidate": "bddb15698cf18f9ebfaf80a8cb63132949f1b62a1303cb41b7f0bfb0b8b07c7c",
+        "differences": []
+      },
+      "text_and_partitions": {
+        "files": 6,
+        "reference": "03c11bd7169ae8ddc0b7555a76b57ee4f6c9df7403f3696aa4cfef76897564a5",
+        "candidate": "03c11bd7169ae8ddc0b7555a76b57ee4f6c9df7403f3696aa4cfef76897564a5",
+        "differences": []
+      },
+      "model_outputs": {
+        "files": 56,
+        "reference": "9c492116768e18591ce5047072fc2168a94cb91028450514c49116e4808f63ed",
+        "candidate": "9c492116768e18591ce5047072fc2168a94cb91028450514c49116e4808f63ed",
+        "differences": []
+      }
+    }
+  },
+  "identical_epoch_losses": 200,
+  "first_gate_model_sha256": "6aea59a966388dd9796868d6855f325030665ee5e7000f148e89ec64fd83cd62",
+  "replicated_gate_model_sha256": "6aea59a966388dd9796868d6855f325030665ee5e7000f148e89ec64fd83cd62",
+  "gate_model_file_match": true,
+  "second_timing": {
+    "n": 256,
+    "peak_bytes": 3826419200,
+    "middle": 33,
+    "human": 9,
+    "batch_gate_differences": 1,
+    "paired_time_reduction": 0.5674373583908294,
+    "ci95": [
+      0.5256036462432726,
+      0.6077700639427291
+    ],
+    "cascade_ms": {
+      "mean": 16.70621367156855,
+      "median": 11.312650050967932,
+      "p95": 50.03662500530481
+    },
+    "referee_ms": {
+      "mean": 38.621489848083,
+      "median": 37.7602000371553,
+      "p95": 43.88132502208464
+    }
+  },
+  "first_stats": {
+    "n": 256,
+    "peak_bytes": 3826419200,
+    "middle": 33,
+    "human": 9,
+    "batch_gate_differences": 1,
+    "paired_time_reduction": 0.562434261808782,
+    "ci95": [
+      0.52046470179755,
+      0.6020799967344228
+    ],
+    "cascade_ms": {
+      "mean": 17.594817960798537,
+      "median": 12.022099981550127,
+      "p95": 51.5147749974858
+    },
+    "referee_ms": {
+      "mean": 40.21068476140499,
+      "median": 39.475750003475696,
+      "p95": 47.80622498947196
+    }
+  },
+  "repeat_request_timings": [
+    {
+      "id": 958,
+      "referee_ms": 40.5964000383392,
+      "cascade_ms": 11.130200000479817,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2376,
+      "referee_ms": 37.40320005454123,
+      "cascade_ms": 10.98470005672425,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 957,
+      "referee_ms": 36.96850000414997,
+      "cascade_ms": 11.387999984435737,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1635,
+      "referee_ms": 38.51240000221878,
+      "cascade_ms": 17.777299974113703,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1755,
+      "referee_ms": 38.02279999945313,
+      "cascade_ms": 10.629900032654405,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 639,
+      "referee_ms": 38.95770001690835,
+      "cascade_ms": 11.100600007921457,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 164,
+      "referee_ms": 42.493200046010315,
+      "cascade_ms": 10.764300008304417,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1556,
+      "referee_ms": 37.742999964393675,
+      "cascade_ms": 11.163200018927455,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3942,
+      "referee_ms": 37.80019993428141,
+      "cascade_ms": 11.042700032703578,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 810,
+      "referee_ms": 40.016200044192374,
+      "cascade_ms": 10.660400032065809,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 298,
+      "referee_ms": 36.84070007875562,
+      "cascade_ms": 11.022999999113381,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2301,
+      "referee_ms": 37.40279993508011,
+      "cascade_ms": 12.48239993583411,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2666,
+      "referee_ms": 37.768300040625036,
+      "cascade_ms": 11.185400071553886,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 955,
+      "referee_ms": 42.205700068734586,
+      "cascade_ms": 10.851699975319207,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 4715,
+      "referee_ms": 37.531399982981384,
+      "cascade_ms": 11.775600025430322,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2511,
+      "referee_ms": 36.96800000034273,
+      "cascade_ms": 10.597100015729666,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 65,
+      "referee_ms": 39.60450005251914,
+      "cascade_ms": 49.42439997103065,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2979,
+      "referee_ms": 36.92720003891736,
+      "cascade_ms": 52.019800059497356,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3414,
+      "referee_ms": 36.966899991966784,
+      "cascade_ms": 11.359900003299117,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 566,
+      "referee_ms": 37.01990004628897,
+      "cascade_ms": 11.210700031369925,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 1318,
+      "referee_ms": 37.73019998334348,
+      "cascade_ms": 53.04430006071925,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4023,
+      "referee_ms": 38.07750006671995,
+      "cascade_ms": 11.944100027903914,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2481,
+      "referee_ms": 37.01670002192259,
+      "cascade_ms": 11.09450007788837,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 1169,
+      "referee_ms": 42.96240000985563,
+      "cascade_ms": 11.073000030592084,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 1492,
+      "referee_ms": 36.849600030109286,
+      "cascade_ms": 10.866800090298057,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 3233,
+      "referee_ms": 38.02400000859052,
+      "cascade_ms": 11.043199920095503,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2200,
+      "referee_ms": 37.944499985314906,
+      "cascade_ms": 10.855100001208484,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 863,
+      "referee_ms": 41.663700016215444,
+      "cascade_ms": 47.680199961178005,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4457,
+      "referee_ms": 36.95550002157688,
+      "cascade_ms": 48.828600090928376,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3238,
+      "referee_ms": 36.56130004674196,
+      "cascade_ms": 11.448900098912418,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1570,
+      "referee_ms": 38.3496000431478,
+      "cascade_ms": 14.203200000338256,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 30,
+      "referee_ms": 38.546099909581244,
+      "cascade_ms": 12.021799921058118,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 507,
+      "referee_ms": 37.36259997822344,
+      "cascade_ms": 11.024400009773672,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 685,
+      "referee_ms": 41.69209999963641,
+      "cascade_ms": 47.581200022250414,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 795,
+      "referee_ms": 36.61690000444651,
+      "cascade_ms": 11.234699981287122,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 2
+    },
+    {
+      "id": 3157,
+      "referee_ms": 39.73970003426075,
+      "cascade_ms": 12.16539996676147,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4818,
+      "referee_ms": 38.8372999150306,
+      "cascade_ms": 11.579099926166236,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 149,
+      "referee_ms": 36.68180003296584,
+      "cascade_ms": 11.123199947178364,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2751,
+      "referee_ms": 38.465000106953084,
+      "cascade_ms": 10.749200009740889,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 3598,
+      "referee_ms": 38.74520002864301,
+      "cascade_ms": 48.74770005699247,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1640,
+      "referee_ms": 37.091100006364286,
+      "cascade_ms": 11.718600057065487,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1017,
+      "referee_ms": 36.89939994364977,
+      "cascade_ms": 11.645799968391657,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4495,
+      "referee_ms": 36.424499936401844,
+      "cascade_ms": 11.265799985267222,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2827,
+      "referee_ms": 37.460200022906065,
+      "cascade_ms": 10.973700089380145,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2791,
+      "referee_ms": 37.0892999926582,
+      "cascade_ms": 10.91339997947216,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 1163,
+      "referee_ms": 34.67840002849698,
+      "cascade_ms": 45.80979992169887,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2542,
+      "referee_ms": 37.53149998374283,
+      "cascade_ms": 10.964700020849705,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 1646,
+      "referee_ms": 40.23629997391254,
+      "cascade_ms": 11.16250001359731,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 1980,
+      "referee_ms": 38.22660003788769,
+      "cascade_ms": 50.99929997231811,
+      "gate": 1,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2080,
+      "referee_ms": 37.00010001193732,
+      "cascade_ms": 11.591300019063056,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 4694,
+      "referee_ms": 38.58360007870942,
+      "cascade_ms": 10.80819999333471,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2307,
+      "referee_ms": 37.112300051376224,
+      "cascade_ms": 11.09729998279363,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 291,
+      "referee_ms": 35.967000061646104,
+      "cascade_ms": 14.250300009734929,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 4574,
+      "referee_ms": 44.15289999451488,
+      "cascade_ms": 11.542499996721745,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 878,
+      "referee_ms": 39.12580001633614,
+      "cascade_ms": 51.56970000825822,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3693,
+      "referee_ms": 37.700099986977875,
+      "cascade_ms": 11.729700025171041,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 1151,
+      "referee_ms": 40.288299904204905,
+      "cascade_ms": 11.155699961818755,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4252,
+      "referee_ms": 38.473399938084185,
+      "cascade_ms": 50.44140003155917,
+      "gate": 1,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 1834,
+      "referee_ms": 38.44559995923191,
+      "cascade_ms": 12.244599987752736,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2320,
+      "referee_ms": 39.809999987483025,
+      "cascade_ms": 11.581300059333444,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2490,
+      "referee_ms": 40.477000060491264,
+      "cascade_ms": 11.366700055077672,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 4024,
+      "referee_ms": 44.09219999797642,
+      "cascade_ms": 10.871700011193752,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2340,
+      "referee_ms": 36.16450005210936,
+      "cascade_ms": 11.301900027319789,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2413,
+      "referee_ms": 36.489900085143745,
+      "cascade_ms": 11.367400060407817,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4125,
+      "referee_ms": 37.541900062933564,
+      "cascade_ms": 14.774000039324164,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1146,
+      "referee_ms": 37.15119999833405,
+      "cascade_ms": 49.74179994314909,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3185,
+      "referee_ms": 38.16999995615333,
+      "cascade_ms": 11.176200001500547,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4598,
+      "referee_ms": 36.975600058212876,
+      "cascade_ms": 10.987200075760484,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 968,
+      "referee_ms": 36.796399974264205,
+      "cascade_ms": 10.95670007634908,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 868,
+      "referee_ms": 39.93690002243966,
+      "cascade_ms": 11.354100075550377,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3993,
+      "referee_ms": 37.26840007584542,
+      "cascade_ms": 10.634100064635277,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3206,
+      "referee_ms": 37.015499896369874,
+      "cascade_ms": 48.74040000140667,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2050,
+      "referee_ms": 36.90039995126426,
+      "cascade_ms": 11.0084000043571,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3419,
+      "referee_ms": 37.05279994755983,
+      "cascade_ms": 10.704900021664798,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2125,
+      "referee_ms": 36.07400006148964,
+      "cascade_ms": 11.297799996100366,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3000,
+      "referee_ms": 37.53049997612834,
+      "cascade_ms": 11.389599996618927,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2175,
+      "referee_ms": 36.92059998866171,
+      "cascade_ms": 11.113099986687303,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 2230,
+      "referee_ms": 37.068799952976406,
+      "cascade_ms": 48.65599994082004,
+      "gate": 1,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2160,
+      "referee_ms": 37.473400007002056,
+      "cascade_ms": 11.23509998433292,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3563,
+      "referee_ms": 37.267600069753826,
+      "cascade_ms": 10.774699971079826,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3707,
+      "referee_ms": 37.24790003616363,
+      "cascade_ms": 11.826799949631095,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4744,
+      "referee_ms": 36.725100013427436,
+      "cascade_ms": 11.133700027130544,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3677,
+      "referee_ms": 37.18089999165386,
+      "cascade_ms": 18.662999966181815,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2496,
+      "referee_ms": 37.13389998301864,
+      "cascade_ms": 11.202599969692528,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2920,
+      "referee_ms": 37.12789993733168,
+      "cascade_ms": 11.527700000442564,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 0
+    },
+    {
+      "id": 817,
+      "referee_ms": 37.91170008480549,
+      "cascade_ms": 10.821399977430701,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 1985,
+      "referee_ms": 37.48920001089573,
+      "cascade_ms": 11.974200024269521,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 1410,
+      "referee_ms": 40.135900024324656,
+      "cascade_ms": 11.801699991337955,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 284,
+      "referee_ms": 37.59020008146763,
+      "cascade_ms": 10.693700052797794,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 1007,
+      "referee_ms": 37.30119997635484,
+      "cascade_ms": 14.059300068765879,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 2
+    },
+    {
+      "id": 1707,
+      "referee_ms": 37.39159996621311,
+      "cascade_ms": 11.256299912929535,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3840,
+      "referee_ms": 43.01509994547814,
+      "cascade_ms": 11.501999921165407,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1058,
+      "referee_ms": 36.86880005989224,
+      "cascade_ms": 11.627300060354173,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2639,
+      "referee_ms": 37.01299999374896,
+      "cascade_ms": 10.831100051291287,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 1308,
+      "referee_ms": 39.09410000778735,
+      "cascade_ms": 11.321500060148537,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2273,
+      "referee_ms": 36.97100002318621,
+      "cascade_ms": 11.221099994145334,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 38,
+      "referee_ms": 38.34379999898374,
+      "cascade_ms": 10.914200101979077,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2681,
+      "referee_ms": 36.83110000565648,
+      "cascade_ms": 10.983100044541061,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 2
+    },
+    {
+      "id": 3790,
+      "referee_ms": 36.52149997651577,
+      "cascade_ms": 13.495499966666102,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 2
+    },
+    {
+      "id": 1860,
+      "referee_ms": 40.747900027781725,
+      "cascade_ms": 10.875900043174624,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 165,
+      "referee_ms": 35.65639990847558,
+      "cascade_ms": 10.72969997767359,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1118,
+      "referee_ms": 38.10539992991835,
+      "cascade_ms": 48.25140000320971,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2507,
+      "referee_ms": 37.984600057825446,
+      "cascade_ms": 11.531000025570393,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 1209,
+      "referee_ms": 36.90950002055615,
+      "cascade_ms": 57.50810005702078,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 334,
+      "referee_ms": 40.267699980176985,
+      "cascade_ms": 11.707999976351857,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2147,
+      "referee_ms": 46.905399998649955,
+      "cascade_ms": 18.668700009584427,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 2
+    },
+    {
+      "id": 603,
+      "referee_ms": 37.80109994113445,
+      "cascade_ms": 11.921900091692805,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 177,
+      "referee_ms": 37.01189998537302,
+      "cascade_ms": 11.069699889048934,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 3572,
+      "referee_ms": 37.93910006061196,
+      "cascade_ms": 11.130200000479817,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2964,
+      "referee_ms": 37.32190001755953,
+      "cascade_ms": 11.293499963358045,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2844,
+      "referee_ms": 36.91590006928891,
+      "cascade_ms": 11.291799950413406,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 1746,
+      "referee_ms": 38.76800008583814,
+      "cascade_ms": 11.457100044935942,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2776,
+      "referee_ms": 36.49780002888292,
+      "cascade_ms": 10.918800020590425,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3244,
+      "referee_ms": 40.65480001736432,
+      "cascade_ms": 11.009300011210144,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3291,
+      "referee_ms": 40.55769997648895,
+      "cascade_ms": 11.078400071710348,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4041,
+      "referee_ms": 40.681199985556304,
+      "cascade_ms": 20.550499903038144,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 2
+    },
+    {
+      "id": 3551,
+      "referee_ms": 38.91000000294298,
+      "cascade_ms": 11.133600026369095,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 268,
+      "referee_ms": 42.39220009185374,
+      "cascade_ms": 11.457200045697391,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4548,
+      "referee_ms": 37.040899973362684,
+      "cascade_ms": 12.414199998602271,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2654,
+      "referee_ms": 38.646899978630245,
+      "cascade_ms": 11.211899924091995,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1839,
+      "referee_ms": 37.73660003207624,
+      "cascade_ms": 11.486400035209954,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 3450,
+      "referee_ms": 42.589199962094426,
+      "cascade_ms": 11.700000031851232,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4328,
+      "referee_ms": 38.23379997629672,
+      "cascade_ms": 58.84690000675619,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2394,
+      "referee_ms": 40.64160003326833,
+      "cascade_ms": 11.448099976405501,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4820,
+      "referee_ms": 39.06669991556555,
+      "cascade_ms": 17.839599982835352,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 1
+    },
+    {
+      "id": 4081,
+      "referee_ms": 41.1411999957636,
+      "cascade_ms": 11.48390001617372,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 4463,
+      "referee_ms": 37.04810002818704,
+      "cascade_ms": 11.840699939057231,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2467,
+      "referee_ms": 37.39690000656992,
+      "cascade_ms": 11.333299917168915,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4835,
+      "referee_ms": 46.04420007672161,
+      "cascade_ms": 11.24829996842891,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4710,
+      "referee_ms": 36.91410005558282,
+      "cascade_ms": 11.329500004649162,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4197,
+      "referee_ms": 44.87909993622452,
+      "cascade_ms": 11.115599889308214,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4122,
+      "referee_ms": 39.25370005890727,
+      "cascade_ms": 11.088900035247207,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 712,
+      "referee_ms": 41.84369998984039,
+      "cascade_ms": 14.62939998600632,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1895,
+      "referee_ms": 38.45449991058558,
+      "cascade_ms": 16.256900038570166,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 893,
+      "referee_ms": 37.86639997269958,
+      "cascade_ms": 49.66700007207692,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 918,
+      "referee_ms": 37.68279997166246,
+      "cascade_ms": 11.20690000243485,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 2577,
+      "referee_ms": 38.333100033923984,
+      "cascade_ms": 12.498000054620206,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4067,
+      "referee_ms": 38.05670002475381,
+      "cascade_ms": 10.920899920165539,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4036,
+      "referee_ms": 40.20769998896867,
+      "cascade_ms": 48.92530001234263,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4773,
+      "referee_ms": 50.706899957731366,
+      "cascade_ms": 11.2303999485448,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 166,
+      "referee_ms": 37.90989995468408,
+      "cascade_ms": 20.163999986834824,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1806,
+      "referee_ms": 37.613000022247434,
+      "cascade_ms": 49.281799932941794,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4626,
+      "referee_ms": 40.19650002010167,
+      "cascade_ms": 11.858999961987138,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2310,
+      "referee_ms": 40.24460003711283,
+      "cascade_ms": 11.109399958513677,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 999,
+      "referee_ms": 40.90839996933937,
+      "cascade_ms": 11.285900021903217,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 588,
+      "referee_ms": 37.74329996667802,
+      "cascade_ms": 11.119899922050536,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3988,
+      "referee_ms": 38.929899921640754,
+      "cascade_ms": 10.866499971598387,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4615,
+      "referee_ms": 37.242199992761016,
+      "cascade_ms": 11.351699940860271,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2470,
+      "referee_ms": 40.04200000781566,
+      "cascade_ms": 11.282099992968142,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4635,
+      "referee_ms": 38.479800103232265,
+      "cascade_ms": 10.988099966198206,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2567,
+      "referee_ms": 37.35600004438311,
+      "cascade_ms": 10.997300036251545,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4481,
+      "referee_ms": 37.4860999872908,
+      "cascade_ms": 51.90049996599555,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 12,
+      "referee_ms": 36.141699994914234,
+      "cascade_ms": 11.249399976804852,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3581,
+      "referee_ms": 38.61260006669909,
+      "cascade_ms": 11.018399964086711,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 300,
+      "referee_ms": 37.276299903169274,
+      "cascade_ms": 11.113299988210201,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 1261,
+      "referee_ms": 37.72610006853938,
+      "cascade_ms": 11.311799986287951,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2106,
+      "referee_ms": 36.7303000530228,
+      "cascade_ms": 11.450499994680285,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1082,
+      "referee_ms": 37.73370000999421,
+      "cascade_ms": 11.65419991593808,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 0
+    },
+    {
+      "id": 670,
+      "referee_ms": 38.18489995319396,
+      "cascade_ms": 10.989399976097047,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 964,
+      "referee_ms": 39.743300061672926,
+      "cascade_ms": 11.549800052307546,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2,
+      "referee_ms": 37.2021000366658,
+      "cascade_ms": 11.296199983917177,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3973,
+      "referee_ms": 36.1158000305295,
+      "cascade_ms": 11.241600033827126,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 502,
+      "referee_ms": 39.22869998496026,
+      "cascade_ms": 47.07779991440475,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 117,
+      "referee_ms": 36.75849991850555,
+      "cascade_ms": 11.178600019775331,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 153,
+      "referee_ms": 37.53470000810921,
+      "cascade_ms": 11.287100031040609,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2649,
+      "referee_ms": 37.291400018148124,
+      "cascade_ms": 11.397499940358102,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2111,
+      "referee_ms": 36.94350004661828,
+      "cascade_ms": 11.254800017923117,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 3619,
+      "referee_ms": 36.91709996201098,
+      "cascade_ms": 10.854599997401237,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2036,
+      "referee_ms": 38.26369997113943,
+      "cascade_ms": 10.680500068701804,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2603,
+      "referee_ms": 37.29670005850494,
+      "cascade_ms": 10.795200010761619,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3937,
+      "referee_ms": 37.08399995230138,
+      "cascade_ms": 47.391099971719086,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3577,
+      "referee_ms": 39.389500045217574,
+      "cascade_ms": 11.010100017301738,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4276,
+      "referee_ms": 35.942899994552135,
+      "cascade_ms": 10.894399951212108,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 1965,
+      "referee_ms": 42.605599970556796,
+      "cascade_ms": 12.082899920642376,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4450,
+      "referee_ms": 38.2060999982059,
+      "cascade_ms": 11.68990007136017,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 598,
+      "referee_ms": 38.55580009985715,
+      "cascade_ms": 11.785599985159934,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2455,
+      "referee_ms": 40.90809996705502,
+      "cascade_ms": 50.48370000440627,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 4368,
+      "referee_ms": 42.828200035728514,
+      "cascade_ms": 13.227600022219121,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3631,
+      "referee_ms": 39.63260003365576,
+      "cascade_ms": 11.268700007349253,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4112,
+      "referee_ms": 37.34130004886538,
+      "cascade_ms": 49.20070001389831,
+      "gate": 1,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4740,
+      "referee_ms": 43.83470001630485,
+      "cascade_ms": 11.568999965675175,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2167,
+      "referee_ms": 37.516499985940754,
+      "cascade_ms": 11.364299920387566,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 4746,
+      "referee_ms": 36.78850003052503,
+      "cascade_ms": 10.91810001526028,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 845,
+      "referee_ms": 38.20279997307807,
+      "cascade_ms": 12.66180002130568,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 784,
+      "referee_ms": 37.02980000525713,
+      "cascade_ms": 11.113799992017448,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 4619,
+      "referee_ms": 39.11619994323701,
+      "cascade_ms": 12.806699960492551,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3455,
+      "referee_ms": 38.25059998780489,
+      "cascade_ms": 50.55379995610565,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1700,
+      "referee_ms": 37.752100033685565,
+      "cascade_ms": 11.018300079740584,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2867,
+      "referee_ms": 36.909100017510355,
+      "cascade_ms": 10.796300019137561,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 1416,
+      "referee_ms": 37.066300050355494,
+      "cascade_ms": 11.237499886192381,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 1
+    },
+    {
+      "id": 3524,
+      "referee_ms": 37.49499993864447,
+      "cascade_ms": 11.940500000491738,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2930,
+      "referee_ms": 41.13339993637055,
+      "cascade_ms": 11.226299917325377,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 3107,
+      "referee_ms": 38.88190002180636,
+      "cascade_ms": 11.314500006847084,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3860,
+      "referee_ms": 39.3893999280408,
+      "cascade_ms": 10.878499946556985,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 2
+    },
+    {
+      "id": 4071,
+      "referee_ms": 39.647100027650595,
+      "cascade_ms": 11.516400030814111,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 3211,
+      "referee_ms": 37.61789994314313,
+      "cascade_ms": 18.21060001384467,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2070,
+      "referee_ms": 37.31829999014735,
+      "cascade_ms": 50.57109997142106,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1720,
+      "referee_ms": 37.537200027145445,
+      "cascade_ms": 10.687500005587935,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 1038,
+      "referee_ms": 44.021200039424,
+      "cascade_ms": 11.022299993783236,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4487,
+      "referee_ms": 39.75450003053993,
+      "cascade_ms": 11.131500010378659,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 391,
+      "referee_ms": 38.59330003615469,
+      "cascade_ms": 11.607200023718178,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4166,
+      "referee_ms": 37.87529992405325,
+      "cascade_ms": 11.132699903100729,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2097,
+      "referee_ms": 37.405199953354895,
+      "cascade_ms": 11.069500003941357,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 959,
+      "referee_ms": 36.991999950259924,
+      "cascade_ms": 11.704199947416782,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1267,
+      "referee_ms": 38.503500050865114,
+      "cascade_ms": 11.178300017490983,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1574,
+      "referee_ms": 43.1768000125885,
+      "cascade_ms": 11.087800026871264,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4030,
+      "referee_ms": 38.76760008279234,
+      "cascade_ms": 49.61650003679097,
+      "gate": 1,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 644,
+      "referee_ms": 37.36930002924055,
+      "cascade_ms": 12.68430007621646,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 491,
+      "referee_ms": 39.99150008894503,
+      "cascade_ms": 13.166200020350516,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 4314,
+      "referee_ms": 37.58789994753897,
+      "cascade_ms": 50.0009999377653,
+      "gate": 1,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2924,
+      "referee_ms": 37.524999934248626,
+      "cascade_ms": 11.351399938575923,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3877,
+      "referee_ms": 38.86670002248138,
+      "cascade_ms": 50.02229998353869,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 229,
+      "referee_ms": 38.44489995390177,
+      "cascade_ms": 12.376099941320717,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 2224,
+      "referee_ms": 37.13039995636791,
+      "cascade_ms": 11.275600059889257,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2519,
+      "referee_ms": 37.02839999459684,
+      "cascade_ms": 11.034699971787632,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2351,
+      "referee_ms": 37.212600000202656,
+      "cascade_ms": 10.772500070743263,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 3437,
+      "referee_ms": 41.17789992596954,
+      "cascade_ms": 14.655099948868155,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2599,
+      "referee_ms": 44.25339994486421,
+      "cascade_ms": 11.603399994783103,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 206,
+      "referee_ms": 36.719600087963045,
+      "cascade_ms": 11.209400021471083,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 173,
+      "referee_ms": 41.177800041623414,
+      "cascade_ms": 11.313500115647912,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 4299,
+      "referee_ms": 38.337400066666305,
+      "cascade_ms": 11.185199953615665,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 2797,
+      "referee_ms": 36.288300063461065,
+      "cascade_ms": 12.16549996752292,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 1750,
+      "referee_ms": 45.31820002011955,
+      "cascade_ms": 11.163300019688904,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 323,
+      "referee_ms": 37.395099992863834,
+      "cascade_ms": 10.648699942976236,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3538,
+      "referee_ms": 37.86530008073896,
+      "cascade_ms": 11.263899970799685,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 2
+    },
+    {
+      "id": 424,
+      "referee_ms": 49.25619997084141,
+      "cascade_ms": 13.917799922637641,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 1419,
+      "referee_ms": 45.96979997586459,
+      "cascade_ms": 10.859400033950806,
+      "gate": 2,
+      "automated_label": -1,
+      "referee_label": 1
+    },
+    {
+      "id": 1246,
+      "referee_ms": 37.29779995046556,
+      "cascade_ms": 11.158599983900785,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 224,
+      "referee_ms": 37.91139996610582,
+      "cascade_ms": 11.421500006690621,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 3016,
+      "referee_ms": 41.820499929599464,
+      "cascade_ms": 63.13519994728267,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 4018,
+      "referee_ms": 46.99499998241663,
+      "cascade_ms": 11.883000028319657,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4445,
+      "referee_ms": 36.37639991939068,
+      "cascade_ms": 11.580699938349426,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 1
+    },
+    {
+      "id": 4672,
+      "referee_ms": 38.96320005878806,
+      "cascade_ms": 11.256200028583407,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 4573,
+      "referee_ms": 38.02529990207404,
+      "cascade_ms": 11.164200026541948,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 3958,
+      "referee_ms": 40.675500058569014,
+      "cascade_ms": 13.121400028467178,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 3772,
+      "referee_ms": 41.07309994287789,
+      "cascade_ms": 13.613299932330847,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 4186,
+      "referee_ms": 39.039499941281974,
+      "cascade_ms": 11.20690000243485,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2660,
+      "referee_ms": 38.169800071045756,
+      "cascade_ms": 11.073900037445128,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2936,
+      "referee_ms": 39.79200008325279,
+      "cascade_ms": 12.021400034427643,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2517,
+      "referee_ms": 37.06949995830655,
+      "cascade_ms": 11.693899985402822,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 3915,
+      "referee_ms": 37.15270000975579,
+      "cascade_ms": 11.28959993366152,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 1932,
+      "referee_ms": 37.340300041250885,
+      "cascade_ms": 11.609800043515861,
+      "gate": 0,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 2419,
+      "referee_ms": 37.040899973362684,
+      "cascade_ms": 10.82450000103563,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 2766,
+      "referee_ms": 35.461099934764206,
+      "cascade_ms": 11.82020001579076,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 2812,
+      "referee_ms": 37.99830004572868,
+      "cascade_ms": 10.850399965420365,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 3731,
+      "referee_ms": 36.47719998843968,
+      "cascade_ms": 50.07960007060319,
+      "gate": 1,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 448,
+      "referee_ms": 36.32590000052005,
+      "cascade_ms": 11.261399951763451,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 386,
+      "referee_ms": 37.355200038291514,
+      "cascade_ms": 10.890400037169456,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    },
+    {
+      "id": 652,
+      "referee_ms": 36.98110010009259,
+      "cascade_ms": 48.00830001477152,
+      "gate": 1,
+      "automated_label": 0,
+      "referee_label": 0
+    },
+    {
+      "id": 1288,
+      "referee_ms": 36.58850002102554,
+      "cascade_ms": 11.005499982275069,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 0
+    },
+    {
+      "id": 1970,
+      "referee_ms": 37.08030004054308,
+      "cascade_ms": 11.020999983884394,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 3361,
+      "referee_ms": 45.64209992531687,
+      "cascade_ms": 12.267699930816889,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 1
+    },
+    {
+      "id": 3310,
+      "referee_ms": 41.18810000363737,
+      "cascade_ms": 15.61010000295937,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 3105,
+      "referee_ms": 40.1916999835521,
+      "cascade_ms": 12.797900009900331,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 0
+    },
+    {
+      "id": 1372,
+      "referee_ms": 36.96699999272823,
+      "cascade_ms": 10.979700018651783,
+      "gate": 0,
+      "automated_label": 1,
+      "referee_label": 2
+    },
+    {
+      "id": 3845,
+      "referee_ms": 37.32130001299083,
+      "cascade_ms": 10.938100051134825,
+      "gate": 0,
+      "automated_label": 2,
+      "referee_label": 2
+    }
+  ],
+  "verified_source_date": "2026-12-18",
+  "seed_policy": "Five seeds per fold, shared split design, new initialization and fitting from public base weights.",
+  "identical_deployment_parameters": 124647939
+}

@@ -1,0 +1,26 @@
+{
+  "name": "kd_f2_s71",
+  "signature": "9d5fb6a9d8043c1bdebeb2ef913ca147fe5f13f40b0fa45a30f7c39aafe9240c_545e37ff5a15155ca83f7e8754ce1bf67a964c2f9fee81bd6a49ba8de6778c8a_ccc9dadc794ea5336dbb867ff4b43f9384422f68c7d6ce4e3c4f8aac3eee0d9d",
+  "n_train": 3385,
+  "n_eval": 7779,
+  "fold": 2,
+  "seed": 71,
+  "soft_weight": 0.25,
+  "parameters": 124647939,
+  "epochs": 4,
+  "steps": 424,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "training_seconds": 32.38727549999021,
+  "eval_seconds": 2.2250104000559077,
+  "peak_fit_bytes": 3457537536,
+  "training_loss": [
+    0.8245547048098227,
+    0.569989888178545,
+    0.5075824957302437,
+    0.46942785987121494
+  ],
+  "train_truncated": 1,
+  "original_sha256": "799cef130efdb09a8572f0d7879898fee07fa2885ff7c54910fe4fd86f94d054",
+  "sha256": "bb62dcac5e86f0e3d20aa1baa904a5ee25b5576539f9dfdb91c5876477ac944d"
+}

@@ -1,0 +1,13 @@
+target,signal,n,block,family,controls,estimate,lo,hi,p,draws,p_holm
+crisis,between,177,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend,0.1396320943585625,-0.027534212389256164,0.31197018218679906,0.1114,4999,1.0
+crisis,pooled_entropy,177,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend,-0.17190451909009855,-0.35405123677874006,0.030756529264686555,0.0832,4999,0.9984
+STLFSI,between,139,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend version2 version3 version4,-0.05263267717481468,-0.22913938881853713,0.3079513009140797,0.718,4999,1.0
+STLFSI,pooled_entropy,139,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend version2 version3 version4,0.0030775903946299284,-0.2781195232190013,0.3627774697172164,0.9864,4999,1.0
+NFCI,between,128,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend,0.006827642280986956,-0.21292795474845733,0.47036457121404324,0.9706,4999,1.0
+NFCI,pooled_entropy,128,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend,0.23588988694192894,-0.22525501993574062,0.4904174980423654,0.329,4999,1.0
+log_fwd20,between,176,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend,0.09277077901799131,-0.05871553123206935,0.23219569234383067,0.2196,4999,1.0
+log_fwd20,pooled_entropy,176,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend,-0.01171369047164506,-0.176290241957338,0.13615665665648422,0.8772,4999,1.0
+STLFSI_future,between,134,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend version2 version3 version4 STLFSI,0.11842963428988897,-0.07326755615328549,0.316510042119306,0.231,4999,1.0
+STLFSI_future,pooled_entropy,134,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend version2 version3 version4 STLFSI,-0.04548352277764799,-0.28041799586071975,0.11902465073255446,0.674,4999,1.0
+NFCI_future,between,127,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend NFCI,0.03104012565721446,-0.33536623481938016,0.261190163889699,0.8466,4999,1.0
+NFCI_future,pooled_entropy,127,8,individual,log_words log_sentences sentiment dispersion lm_mean lm_var novelty tfidf log_vix log_rv trend NFCI,0.2003447057533973,-0.16944343592470978,0.41548861003210774,0.2536,4999,1.0
