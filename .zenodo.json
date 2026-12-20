@@ -1,9 +1,10 @@
 {
   "title": "Selective Financial Text Distillation",
-  "description": "Reproducible benchmark and empirical study on selective-cascade financial text distillation, calibration, 320 minimal financial direction pairs, human disagreement capture, and point-in-time FOMC crisis-abstention tests controlling for textual novelty and market volatility.",
+  "description": "Reproducible benchmark and empirical study on selective-cascade financial text distillation, calibration, 320 minimal financial direction pairs, human disagreement capture, and point-in-time FOMC crisis-abstention tests controlling for textual novelty and market volatility. Original code, documentation, and the 320 direction pairs are licensed under the MIT + NO CLAUDE License (MITNC-1.0, SPDX: LicenseRef-MITNC-1.0; source-available, permissive for everyone except Anthropic, PBC; see LICENSE). Third-party and derived data retain their respective terms (including CC BY-NC-SA 3.0 for Financial PhraseBank derivatives).",
   "upload_type": "software",
   "access_right": "open",
-  "license": "MIT",
+  "license": "other-open",
+  "notes": "Original repository work is licensed under MIT + NO CLAUDE License (MITNC-1.0, SPDX: LicenseRef-MITNC-1.0; see LICENSE). Third-party inputs and PhraseBank derivatives retain their upstream terms (including CC BY-NC-SA 3.0).",
   "creators": [
     {
       "name": "Huang, Jun",

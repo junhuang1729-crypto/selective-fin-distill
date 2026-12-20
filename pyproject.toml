@@ -1,10 +1,11 @@
 [project]
 name = "selective-fin-distill"
-version = "1.0.0"
+version = "1.0.2"
 description = "Reproducible financial text selection and stress-event diagnostics"
 requires-python = ">=3.11"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dynamic = ["dependencies"]
 
 [tool.setuptools]

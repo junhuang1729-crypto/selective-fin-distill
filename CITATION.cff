@@ -23,7 +23,7 @@ keywords:
   - minimal-pairs
   - fomc
   - financial-stress
-license: MIT
+license-url: "https://github.com/junhuang1729-crypto/selective-fin-distill/blob/main/LICENSE"
 doi: 10.5281/zenodo.25390376
-version: "1.0.1"
-date-released: "2026-12-18"
+version: "1.0.2"
+date-released: "2026-12-20"

@@ -1,6 +1,7 @@
 # Selective Financial Text Distillation
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390376.svg)](https://doi.org/10.5281/zenodo.25390376)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **When a classifier asks for review, does it detect difficult sentences or difficult markets?**
 
@@ -117,7 +118,7 @@ Read the [mechanism study](docs/abstention-crisis-mechanism-study.md) for change
 | [results/tables/](results/tables/) | CSV tables and full compressed risk curves |
 | [docs/figures/](docs/figures/) | Vector PDFs and 300 dpi PNGs |
 
-[MIT](LICENSE) covers the original code, documentation and direction-pair corpus. Source-derived data have separate terms, including **CC BY-NC-SA 3.0** for PhraseBank derivatives. [Data and licenses](docs/data-and-licenses.md) lists attribution and reuse constraints. Raw news, posts, policy documents, financial histories, word lists and pretrained weights stay local. No external inference or publication is required.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`, source-available: MIT-style permissive terms for everyone except Anthropic, PBC) covers the original code, documentation and direction-pair corpus. Source-derived data have separate terms, including **CC BY-NC-SA 3.0** for PhraseBank derivatives. [Data and licenses](docs/data-and-licenses.md) lists attribution and reuse constraints. Raw news, posts, policy documents, financial histories, word lists and pretrained weights stay local. No external inference or publication is required.
 
 ## Contact and citation
 
